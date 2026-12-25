@@ -939,7 +939,8 @@ sup {
 .targets a.node:focus-visible,
 .editor-frame:has(.ln[data-ref~="cloud"]:hover) [data-node="cloud"],
 .editor-frame:has(.ln[data-ref~="lead"]:hover) [data-node="lead"],
-.editor-frame:has(.ln[data-ref~="arch"]:hover) [data-node="arch"] {
+.editor-frame:has(.ln[data-ref~="arch"]:hover) [data-node="arch"],
+.editor-frame:has(.ln[data-ref~="sec"]:hover) [data-node="sec"] {
   border-color: var(--accent);
   background: var(--accent-wash);
   box-shadow: 0 0 0 3px var(--accent-wash);
@@ -955,6 +956,7 @@ sup {
 .editor-frame:has([data-node="cloud"]:is(:hover, :focus-visible)) .ln[data-ref~="cloud"],
 .editor-frame:has([data-node="lead"]:is(:hover, :focus-visible)) .ln[data-ref~="lead"],
 .editor-frame:has([data-node="arch"]:is(:hover, :focus-visible)) .ln[data-ref~="arch"],
+.editor-frame:has([data-node="sec"]:is(:hover, :focus-visible)) .ln[data-ref~="sec"],
 .ln[data-ref]:hover {
   background: var(--accent-wash);
   border-left-color: var(--accent);
@@ -962,7 +964,8 @@ sup {
 
 .editor-frame:has(:is([data-node="cloud"], .ln[data-ref~="cloud"]):is(:hover, :focus-visible)) .edge-cloud,
 .editor-frame:has(:is([data-node="lead"], .ln[data-ref~="lead"]):is(:hover, :focus-visible)) .edge-lead,
-.editor-frame:has(:is([data-node="arch"], .ln[data-ref~="arch"]):is(:hover, :focus-visible)) .edge-arch {
+.editor-frame:has(:is([data-node="arch"], .ln[data-ref~="arch"]):is(:hover, :focus-visible)) .edge-arch,
+.editor-frame:has(:is([data-node="sec"], .ln[data-ref~="sec"]):is(:hover, :focus-visible)) .edge-sec {
   stroke: var(--accent);
   stroke-width: 2;
 }
@@ -1028,6 +1031,10 @@ sup {
 
   .targets li:nth-child(3) {
     animation-delay: 1.25s;
+  }
+
+  .targets li:nth-child(4) {
+    animation-delay: 1.35s;
   }
 
   @keyframes rise {
@@ -1262,24 +1269,8 @@ sup {
 
 @media (min-width: 56rem) {
   .practice {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 0;
-    border-top: 1px solid var(--rule-2);
-  }
-
-  .area {
-    padding: 1.75rem clamp(1.25rem, 2.2vw, 2.25rem) 0.5rem;
-    border-top: 0;
-    border-left: 1px solid var(--rule);
-  }
-
-  .area:first-child {
-    padding-left: 0;
-    border-left: 0;
-  }
-
-  .area:last-child {
-    padding-right: 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(2.75rem, 4vw, 3.75rem) clamp(2.5rem, 5vw, 5rem);
   }
 }
 
