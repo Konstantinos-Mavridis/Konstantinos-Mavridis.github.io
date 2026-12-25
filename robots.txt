@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://konstantinos-mavridis.github.io/sitemap.xml
