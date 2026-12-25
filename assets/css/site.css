@@ -1361,6 +1361,12 @@ svg.wordmark {
   max-width: 36rem;
 }
 
+.feature-body cite {
+  font-style: normal;
+  font-weight: 600;
+  color: var(--ink);
+}
+
 .feature-body > p strong {
   color: var(--ink);
   font-weight: 600;
